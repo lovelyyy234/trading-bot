@@ -1,0 +1,6 @@
+2026-03-13 08:11:10 | INFO     | trading_bot | Logger initialised — writing to: logs/trading_bot_20260313_081110.log
+2026-03-13 08:11:10 | DEBUG    | trading_bot.client | BinanceClient initialised — base_url=https://testnet.binancefuture.com timeout=10s
+2026-03-13 08:11:10 | INFO     | trading_bot.orders | Order request — BUY MARKET BTCUSDT qty=0.001 price=MARKET
+2026-03-13 08:11:10 | INFO     | trading_bot.orders | Order request — SELL LIMIT BTCUSDT qty=0.001 price=65000.00
+2026-03-13 08:11:10 | INFO     | trading_bot.orders | Order request — SELL STOP_MARKET ETHUSDT qty=0.01 price=(stop) 3200.00
+2026-03-13 08:11:10 | WARNING  | trading_bot.orders | Validation failed: Price is required for LIMIT orders.
